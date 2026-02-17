@@ -1,0 +1,21 @@
+# Videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.wmv
+*.webm
+
+# Audios
+*.mp3
+*.wav
+*.aac
+*.flac
+*.ogg
+*.m4a
+
+# Carpeta de exportaciones (opcional)
+export/
+videos/
+audio/
